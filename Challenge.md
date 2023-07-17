@@ -61,3 +61,11 @@ If you're using Code for IBM i, ensure you're building into a unique library. Ac
 Open `mygym.pgm.rpgle` and change the `my text` variable to be something unique and then compile it (using make, ibmi-bob, or `CRTBNDRPG`):
 
 <img width="877" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/3708366/8b8a5535-5b75-4860-8c67-d65b43d35480">
+
+Then call it from a green screen:
+
+1. `CALL QCMD`
+2. `ADDLIBLE LIBRARY`
+3. `CALL MYPGM`
+
+<img width="573" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/3708366/3c78070d-6a69-4324-9dce-7def736fe1db">
