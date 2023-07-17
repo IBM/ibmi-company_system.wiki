@@ -69,3 +69,42 @@ Then call it from a green screen:
 3. `CALL MYPGM`
 
 <img width="573" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/3708366/3c78070d-6a69-4324-9dce-7def736fe1db">
+
+## Change the department program
+
+First, we need to insert data into the table (`department`) that was created in our library:
+
+```sql
+select * from library.department;
+insert into library.department 
+  (deptno, deptname, admrdept, location) values
+  ('AVL', 'Cool department', 'AVL', 'Asheville');
+```
+
+Then if you `CALL DEPTS` you will see your new department:
+
+<img width="416" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/3708366/e64f7365-c2e3-47dc-af15-5132104e41f3">
+
+### Changing the display file
+
+We are going to add the `location` to our display file (notice the `green` lines on the left to indicate what lines were added):
+
+<img width="1457" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/3708366/424b1d53-fa48-4959-9318-846b41824996">
+
+After making changes, use `makei`, `gmake`, or a custom Action to compile this display file:
+
+<img width="618" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/3708366/6bdd6df1-a4d9-4076-8c3c-42236c36a862">
+
+### Change the program
+
+Next step is to adjust the program to select the `LOCATION` column into the `Department` structure, and then write it to the `XLOC` subfield.
+
+<img width="678" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/3708366/cf253872-03dc-4f6e-a346-eea72d437add">
+
+After making changes, use `makei`, `gmake`, or a custom Action to compile this program.
+
+### Seeing the result
+
+If you `CALL DEPTS` you will see your department location:
+
+<img width="474" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/3708366/16feb996-e318-4aed-bc43-7dde22ec8f6f">
