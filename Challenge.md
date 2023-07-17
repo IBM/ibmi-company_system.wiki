@@ -2,6 +2,8 @@ Welcome to the challenge page, where project outline and challenges are defined.
 
 # Project Outline
 
+Clone the ibmi-company_system repository to your local device and open it inside of Visual Studio Code.
+
 * **`.vscode` contains Visual Studio Code specific config.**
    * `actions.json` contains pre-defined commands for compiling or building objects
    * `rpglint.json` contains lint configuration for the RPGLE language.
@@ -14,6 +16,11 @@ Welcome to the challenge page, where project outline and challenges are defined.
    * `employees.pgm.sqlrpgle` is used to display data from the `employee` table, and uses the `emps` display file
 
 # Challenges
+
+## Code for IBM i tips
+
+* When you open a directory up inside of VS Code and then connect to an IBM i, it can keep changes from your local device in sync with a directory on IBM i (this is called 'Deploy')
+* Run Actions with Control+R or Command+R
 
 ## Ensure your path is setup for your user profile
 
@@ -40,3 +47,17 @@ It is possible to build this project with ibmi-bob using the follow command:
 `makei build -e verlibcsy=LIAMA`
 
 You can also build it through Visual Studio Code when the project is open in the workspace and connected to a system:
+
+<img width="615" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/3708366/484e9874-c076-45eb-a774-e30d1c8f98f8">
+
+## Ensure your current library is set
+
+If you're using Code for IBM i, ensure you're building into a unique library. Actions inside of the company_system project put objects into the current library.
+
+<img width="465" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/3708366/b09f99e1-dadc-4c87-a42b-98a084a792b5">
+
+## Change your first program
+
+Open `mygym.pgm.rpgle` and change the `my text` variable to be something unique and then compile it (using make, ibmi-bob, or `CRTBNDRPG`):
+
+<img width="877" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/3708366/8b8a5535-5b75-4860-8c67-d65b43d35480">
