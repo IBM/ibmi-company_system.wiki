@@ -108,3 +108,7 @@ After making changes, use `makei`, `gmake`, or a custom Action to compile this p
 If you `CALL DEPTS` you will see your department location:
 
 <img width="474" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/3708366/16feb996-e318-4aed-bc43-7dde22ec8f6f">
+
+### Bonus step: make a pull request
+
+If you're having with your change, put your changes into a new `feature` branch and submit a pull request to the repository.
