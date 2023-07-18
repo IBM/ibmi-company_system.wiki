@@ -44,7 +44,7 @@ You can also build it through Visual Studio Code when the project is open in the
 
 It is possible to build this project with ibmi-bob using the follow command:
 
-`makei build -e verlibcsy=LIAMA`
+`makei build`
 
 You can also build it through Visual Studio Code when the project is open in the workspace and connected to a system:
 
