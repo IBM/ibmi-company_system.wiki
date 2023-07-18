@@ -54,7 +54,7 @@ You can also build it through Visual Studio Code when the project is open in the
 
 If you're using the IBM i Project Explorer, ensure you're building into a unique library. Actions inside of the company_system project put objects into the current library which can be set by resolving the `CURLIB` variable.
 
-<img width="550" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/32170854/124209f8-9a2a-4a55-8915-f6aecc368499">
+<img width="530" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/32170854/9657f80c-3206-4509-9e6e-149a5ea0cdb7">
 
 ## Change your first program
 
