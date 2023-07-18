@@ -111,4 +111,4 @@ If you `CALL DEPTS` you will see your department location:
 
 ### Bonus step: make a pull request
 
-If you're having with your change, put your changes into a new `feature` branch and submit a pull request to the repository.
+If you're happy with your change, put your changes into a new `feature` branch and submit a pull request to the repository.
