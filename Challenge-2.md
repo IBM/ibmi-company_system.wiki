@@ -30,6 +30,7 @@ If you're using bash, make a `.bashrc` file in your home directory with the foll
 PATH=/QOpenSys/pkgs/bin:$PATH
 ```
 
+<!--
 ## Building with make
 
 It is possible to build this project with make using the follow command:
@@ -39,6 +40,7 @@ It is possible to build this project with make using the follow command:
 You can also build it through Visual Studio Code when the project is open in the workspace and connected to a system:
 
 <img width="621" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/3708366/147d265c-8c52-44b8-94d8-bd5e1a5ecb8a">
+-->
 
 ## Building with ibmi-bob
 
@@ -62,7 +64,7 @@ If you're using the IBM i Project Explorer, ensure you're building into a unique
 
 ## Change your first program
 
-Open `mygym.pgm.rpgle` and change the `my text` variable to be something unique and then compile it (using make, ibmi-bob, or `CRTBNDRPG`):
+Open `mygym.pgm.rpgle` and change the `my text` variable to be something unique and then compile it (using ibmi-bob or `CRTBNDRPG`):
 
 <img width="877" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/3708366/8b8a5535-5b75-4860-8c67-d65b43d35480">
 
