@@ -50,9 +50,13 @@ You can also build it through Visual Studio Code when the project is open in the
 
 <img width="615" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/3708366/484e9874-c076-45eb-a774-e30d1c8f98f8">
 
+The action to build company_system using ibmi-bob will download the associated output.log and joblog.json files once it is finished. If you're using the IBM i Project Explorer, these can be visualized in the Job Log view:
+
+<img width="850" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/32170854/5bc80b7a-3f5c-4d0f-8b52-5bb260cb5144">
+
 ## Ensure your current library is set
 
-If you're using the IBM i Project Explorer, ensure you're building into a unique library. Actions inside of the company_system project put objects into the current library which can be set by resolving the `CURLIB` variable.
+If you're using the IBM i Project Explorer, ensure you're building into a unique library. Actions inside of the company_system project put objects into the current library which can be set by resolving the `CURLIB` variable:
 
 <img width="530" alt="image" src="https://github.com/IBM/ibmi-company_system/assets/32170854/9657f80c-3206-4509-9e6e-149a5ea0cdb7">
 
